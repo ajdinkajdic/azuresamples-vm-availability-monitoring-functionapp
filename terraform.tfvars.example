@@ -1,0 +1,25 @@
+# terraform.tfvars.example
+# Copy this file to terraform.tfvars and fill in your values
+# IMPORTANT: Never commit terraform.tfvars to version control
+
+# Azure Configuration
+resource_group_name     = "rg-tenant-vm-monitoring"
+location                = "swedencentral"
+management_group_id     = "your-management-group-id"  # Get from: az account management-group list
+
+# App Registration (see README.md Step 1 for setup instructions)
+tenant_id               = "your-tenant-id"
+client_id               = "your-client-id"
+client_secret           = "your-client-secret"
+
+# Email Configuration
+sender_email            = "alerts@yourdomain.com"     # Mailbox that sends emails (needs Mail.Send permission)
+alert_email             = "ops-team@yourdomain.com"   # Where to send alerts
+
+# Tags (optional - customize as needed)
+tags = {
+  Environment = "production"
+  ManagedBy   = "terraform"
+  Project     = "vm-availability-monitoring"
+  Owner       = "your-name"
+}

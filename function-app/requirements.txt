@@ -1,0 +1,4 @@
+azure-functions
+azure-identity
+azure-mgmt-resourcegraph
+msgraph-sdk==1.0.0
